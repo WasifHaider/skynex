@@ -19,7 +19,7 @@ export function Hero() {
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-12">
           <div>
             <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-ink/12 bg-paper px-3 py-1.5 font-sans text-[11px] font-semibold text-forest">
-              <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-[#17a06a]" />
+              <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-forest" />
               {site.loadsThisWeek} loads dispatched this week · {site.city}
             </div>
 
@@ -40,7 +40,7 @@ export function Hero() {
             <div className="mt-[30px] flex flex-wrap gap-3">
               <a
                 href={telHref}
-                className="rounded-[9px] bg-forest px-[25px] py-4 font-sans text-[15px] font-bold text-paper shadow-[0_8px_20px_rgba(12,92,60,0.22)] transition hover:bg-forest-dark"
+                className="rounded-[9px] bg-forest px-[25px] py-4 font-sans text-[15px] font-bold text-paper shadow-[0_8px_20px_rgba(11,99,173,0.25)] transition hover:bg-forest-dark"
               >
                 Talk to a Dispatcher
               </a>

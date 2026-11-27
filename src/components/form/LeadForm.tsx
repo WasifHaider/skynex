@@ -35,7 +35,7 @@ function SubmitButton() {
     <button
       type="submit"
       disabled={pending}
-      className="rounded-[9px] bg-forest px-6 py-4 font-sans text-[15px] font-bold text-paper shadow-[0_8px_20px_rgba(12,92,60,0.2)] transition hover:bg-forest-dark disabled:cursor-not-allowed disabled:opacity-70"
+      className="rounded-[9px] bg-forest px-6 py-4 font-sans text-[15px] font-bold text-paper shadow-[0_8px_20px_rgba(11,99,173,0.22)] transition hover:bg-forest-dark disabled:cursor-not-allowed disabled:opacity-70"
     >
       {pending ? "Sending…" : "Get a dispatcher"}
     </button>

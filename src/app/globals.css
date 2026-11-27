@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-ink: #101314;
-  --color-forest: #0e7a4c;
-  --color-forest-dark: #0a5f3b;
-  --color-gold: #ffc233;
+  --color-ink: #0c1420;
+  --color-forest: #0b63ad;
+  --color-forest-dark: #073a66;
+  --color-gold: #22c7ea;
   --color-paper: #ffffff;
   --color-cream: #f5f4ee;
   --color-muted: #565f5c;

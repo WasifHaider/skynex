@@ -36,7 +36,7 @@ export function RateRanges() {
               <div className="flex items-center gap-2.5 font-sans text-[14.5px] font-semibold text-ink">
                 {row.equipment}
                 {row.hot && (
-                  <span className="rounded font-mono text-[9px] font-semibold tracking-[0.1em] text-ink" style={{ background: "#f5c33b", padding: "4px 6px" }}>
+                  <span className="rounded font-mono text-[9px] font-semibold tracking-[0.1em] text-ink" style={{ background: "var(--color-gold)", padding: "4px 6px" }}>
                     HOT
                   </span>
                 )}

@@ -18,7 +18,7 @@ export default function Image() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#0B5D3B",
+          background: "#073A66",
         }}
       >
         <div

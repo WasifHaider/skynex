@@ -93,7 +93,7 @@ export function Testimonials() {
               aria-label={`Go to testimonial ${i + 1}`}
               className="h-1 w-[46px] rounded-full transition-colors"
               style={{
-                background: i === index ? "#f5c33b" : "rgba(252,252,250,.24)",
+                background: i === index ? "var(--color-gold)" : "rgba(252,252,250,.24)",
               }}
             />
           ))}

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Manrope, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
@@ -27,6 +27,10 @@ export const metadata: Metadata = {
   },
   description:
     "Dispatch for owner-operators and small fleets across the lower 48.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0b63ad",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
