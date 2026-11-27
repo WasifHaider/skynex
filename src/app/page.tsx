@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
 import { Hero } from "@/components/hero/Hero";
+import { NoForcedDispatch } from "@/components/sections/NoForcedDispatch";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { Equipment } from "@/components/sections/Equipment";
 import { WhyUs } from "@/components/sections/WhyUs";
@@ -23,6 +24,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <NoForcedDispatch />
       <TrustBar />
       <Equipment />
       <WhyUs />

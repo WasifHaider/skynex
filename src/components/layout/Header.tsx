@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/content/site";
 
@@ -15,8 +16,15 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-ink/10 bg-paper/95 backdrop-blur">
       <div className="mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-4 px-5 sm:px-7">
         <div className="flex items-center gap-9">
-          <Link href="/" className="flex items-center gap-2.5">
-            <span className="box-border h-[26px] w-[26px] rounded-full border-4 border-forest" />
+          <Link href="/" className="flex items-center gap-2">
+            <Image
+              src="/images/logo.png"
+              alt={`${site.name} logo`}
+              width={36}
+              height={31}
+              priority
+              className="h-[32px] w-auto"
+            />
             <span className="font-sans text-[19px] font-extrabold tracking-tight text-ink">
               {site.name}
             </span>

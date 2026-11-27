@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/content/site";
 
 const serviceLinks = [
@@ -14,6 +15,7 @@ const equipmentLinks = [
   "Box truck",
   "Power only",
   "Hotshot",
+  "Sprinter van",
 ];
 
 export function Footer() {
@@ -26,7 +28,15 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="box-border h-6 w-6 rounded-full border-4 border-gold" />
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-paper p-1">
+                <Image
+                  src="/images/logo.png"
+                  alt={`${site.name} logo`}
+                  width={33}
+                  height={29}
+                  className="h-full w-auto"
+                />
+              </span>
               <span className="font-sans text-[18px] font-extrabold tracking-tight text-paper">
                 {site.name}
               </span>

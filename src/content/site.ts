@@ -50,19 +50,19 @@ export type Site = {
 export const site: Site = {
   name: "SkyNex",
   city: "Austin, TX",
-  phone: "+15125550180",
-  phoneDisplay: "(512) 555-0180",
-  email: "dispatch@skynexlogistics.com",
+  phone: "+14694847953",
+  phoneDisplay: "(469) 484-7953",
+  email: "skynexlogestics@gmail.com",
   feeTiers: [
     {
       label: "Semi Trucks",
-      sub: "Dry van, reefer, flatbed, step deck, power only",
-      range: "4–5%",
+      sub: "Dry van, reefer, flatbed, step deck, power-only",
+      range: "3–5%",
     },
     {
       label: "Non-Semi Trucks",
-      sub: "Box trucks & hotshots",
-      range: "6–8%",
+      sub: "Hotshot, box trucks, sprinter vans",
+      range: "5–7%",
     },
   ],
   loadsThisWeek: 318,
@@ -116,7 +116,7 @@ export const site: Site = {
     {
       question: "What do you charge, and when?",
       answer:
-        "A flat percentage of linehaul — 4–5% for semi trucks, 6–8% for box trucks and hotshots — invoiced after the load pays. No setup fee, no monthly minimum, and nothing owed on a week we don't book you.",
+        "A flat percentage of linehaul — 3–5% for semi trucks (dry van, reefer, flatbed, step deck, power-only), 5–7% for non-semi trucks (hotshot, box trucks, sprinter vans) — invoiced after the load pays. No setup fee, no monthly minimum, and nothing owed on a week we don't book you.",
     },
     {
       question: "Am I locked into a contract?",

@@ -26,6 +26,7 @@ const tileCards = [
   { title: "Box Truck", spec: "26' · LIFTGATE", dark: false },
   { title: "Power Only", spec: "DROP & HOOK", dark: false },
   { title: "Hotshot", spec: "GOOSENECK · CDL / NON-CDL", dark: true },
+  { title: "Sprinter Van", spec: "EXPEDITED · NON-CDL", dark: false },
 ];
 
 export function Equipment() {
@@ -42,7 +43,7 @@ export function Equipment() {
             </h2>
           </div>
           <p className="max-w-[300px] font-sans text-[14.5px] leading-[1.55] text-muted">
-            Seven trailer types, one dispatcher who learns your lanes and
+            Eight trailer types, one dispatcher who learns your lanes and
             your home time.
           </p>
         </div>
@@ -74,7 +75,7 @@ export function Equipment() {
           ))}
         </div>
 
-        <div className="mt-3.5 grid grid-cols-2 gap-3.5 lg:grid-cols-4">
+        <div className="mt-3.5 grid grid-cols-2 gap-3.5 lg:grid-cols-5">
           {tileCards.map((tile) => (
             <div
               key={tile.title}
